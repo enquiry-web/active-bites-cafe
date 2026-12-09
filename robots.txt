@@ -1,0 +1,7 @@
+# Active Bites Café — robots.txt
+User-agent: *
+Allow: /
+Disallow: /checkout
+Disallow: /checkout.html
+
+Sitemap: https://enquiry-web.github.io/active-bites-cafe/sitemap.xml

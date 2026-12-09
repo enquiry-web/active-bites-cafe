@@ -1,0 +1,607 @@
+{
+ "site": "Active Bites Café",
+ "base": "https://enquiry-web.github.io/active-bites-cafe",
+ "updated": "2026-12-09",
+ "pages": [
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/",
+   "title": "Active Bites Café (ABC Café) | Healthy Café & Meal Plans, Sector 65 Gurugram",
+   "description": "Chef-made healthy bowls, wraps, toasts, shakes and monthly meal plans in Sector 65, Gurugram — calories and protein on every plate. Order for pickup, dine-in or delivery."
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/privacy.html",
+   "title": "Privacy policy | Active Bites Café",
+   "description": "How Active Bites Café (ABC Café), Gurugram collects, uses and protects your personal data, including WhatsApp messages."
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/terms.html",
+   "title": "Terms of service | Active Bites Café",
+   "description": "Terms for ordering from Active Bites Café (ABC Café), Sector 65, Gurugram — prices, allergies, payment, meal plans and events."
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/refund-policy.html",
+   "title": "Cancellations & refunds | Active Bites Café",
+   "description": "How to cancel an order, meal plan or event with Active Bites Café, and how refunds are paid."
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/data-deletion.html",
+   "title": "Data deletion | Active Bites Café",
+   "description": "How to ask Active Bites Café to delete your personal data, or stop WhatsApp marketing messages."
+  }
+ ],
+ "sections": [
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#plans",
+   "title": "Monthly meal plans"
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu",
+   "title": "Food menu"
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#fuel",
+   "title": "Eat right — nutrition for every body"
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#deal",
+   "title": "The Daily Deal cards"
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip",
+   "title": "Drinks — The Daily Sip"
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#plan",
+   "title": "Build your own bowl"
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#events",
+   "title": "Events & catering"
+  },
+  {
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#visit",
+   "title": "Visit us"
+  }
+ ],
+ "dishes": [
+  {
+   "name": "English Breakfast",
+   "section": "Breakfast",
+   "price_inr": 349,
+   "kcal": 580,
+   "protein_g": 28,
+   "diet": "egg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Spanish Omellete & Toast",
+   "section": "Breakfast",
+   "price_inr": 199,
+   "kcal": 460,
+   "protein_g": 22,
+   "diet": "egg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Scrambled Eggs & Toast",
+   "section": "Breakfast",
+   "price_inr": 169,
+   "kcal": 380,
+   "protein_g": 20,
+   "diet": "egg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Sunny Side Up & Toast",
+   "section": "Breakfast",
+   "price_inr": 169,
+   "kcal": 360,
+   "protein_g": 18,
+   "diet": "egg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Classic Omellete & Toast",
+   "section": "Breakfast",
+   "price_inr": 149,
+   "kcal": 400,
+   "protein_g": 21,
+   "diet": "egg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Guacamole Toast",
+   "section": "Avocado Toast",
+   "price_inr": 249,
+   "kcal": 320,
+   "protein_g": 8,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Guacamole Egg Toast",
+   "section": "Avocado Toast",
+   "price_inr": 279,
+   "kcal": 390,
+   "protein_g": 17,
+   "diet": "egg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Guacamole Cottage Cheese Toast",
+   "section": "Avocado Toast",
+   "price_inr": 299,
+   "kcal": 410,
+   "protein_g": 24,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Guacamole Chicken Toast",
+   "section": "Avocado Toast",
+   "price_inr": 299,
+   "kcal": 430,
+   "protein_g": 35,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Veggie Coleslaw Sandwich",
+   "section": "Coleslaw's Saga",
+   "price_inr": 149,
+   "kcal": 340,
+   "protein_g": 10,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Egg Coleslaw Sandwich",
+   "section": "Coleslaw's Saga",
+   "price_inr": 169,
+   "kcal": 390,
+   "protein_g": 16,
+   "diet": "egg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Chicken Coleslaw Sandwich",
+   "section": "Coleslaw's Saga",
+   "price_inr": 199,
+   "kcal": 420,
+   "protein_g": 24,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Falafel Focaccia",
+   "section": "Oui Oui Baguette",
+   "price_inr": 349,
+   "kcal": 420,
+   "protein_g": 14,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Cottage Cheese Focaccia",
+   "section": "Oui Oui Baguette",
+   "price_inr": 349,
+   "kcal": 340,
+   "protein_g": 10,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Tandoori Chicken Sourdough",
+   "section": "Oui Oui Baguette",
+   "price_inr": 369,
+   "kcal": 440,
+   "protein_g": 22,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Hara Bhara Croissant",
+   "section": "Oui Oui Baguette",
+   "price_inr": 349,
+   "kcal": 380,
+   "protein_g": 12,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Panini Mix Patty",
+   "section": "Oui Oui Baguette",
+   "price_inr": 349,
+   "kcal": 450,
+   "protein_g": 16,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Mushroom Sourdough",
+   "section": "Oui Oui Baguette",
+   "price_inr": 349,
+   "kcal": 390,
+   "protein_g": 13,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Veggie Elite Burger",
+   "section": "Gourmet Burgers",
+   "price_inr": 149,
+   "kcal": 420,
+   "protein_g": 16,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Paneer King Burger",
+   "section": "Gourmet Burgers",
+   "price_inr": 199,
+   "kcal": 510,
+   "protein_g": 24,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Chicken-Verse Burger",
+   "section": "Gourmet Burgers",
+   "price_inr": 229,
+   "kcal": 480,
+   "protein_g": 28,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Veggie Wrap",
+   "section": "That's a Wrap",
+   "price_inr": 259,
+   "kcal": 360,
+   "protein_g": 12,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Paneer Tikka Wrap",
+   "section": "That's a Wrap",
+   "price_inr": 299,
+   "kcal": 430,
+   "protein_g": 20,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Chicken Caesar Wrap",
+   "section": "That's a Wrap",
+   "price_inr": 299,
+   "kcal": 450,
+   "protein_g": 26,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Nacho's Chicken Wrap",
+   "section": "That's a Wrap",
+   "price_inr": 299,
+   "kcal": 460,
+   "protein_g": 27,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Chef's Special Burrito",
+   "section": "That's a Wrap",
+   "price_inr": 299,
+   "kcal": 480,
+   "protein_g": 18,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Chef's Special Chicken Burrito",
+   "section": "That's a Wrap",
+   "price_inr": 349,
+   "kcal": 540,
+   "protein_g": 30,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "C.Dior Margherita",
+   "section": "Carlo's Pizza",
+   "price_inr": 249,
+   "kcal": 320,
+   "protein_g": 14,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Hermes Farmhouse",
+   "section": "Carlo's Pizza",
+   "price_inr": 279,
+   "kcal": 410,
+   "protein_g": 16,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Prada Paneer",
+   "section": "Carlo's Pizza",
+   "price_inr": 299,
+   "kcal": 440,
+   "protein_g": 22,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Balenciaga Bbq Chicken",
+   "section": "Carlo's Pizza",
+   "price_inr": 329,
+   "kcal": 480,
+   "protein_g": 28,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Chicken Burrito Bowl",
+   "section": "Chef's Special",
+   "price_inr": 329,
+   "kcal": 490,
+   "protein_g": 30,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Classic Burrito Bowl",
+   "section": "Power Bowls",
+   "price_inr": 249,
+   "kcal": 420,
+   "protein_g": 16,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Paneer Protein Bowl",
+   "section": "Power Bowls",
+   "price_inr": 329,
+   "kcal": 440,
+   "protein_g": 22,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Pre-workout Meal",
+   "section": "Power Bowls",
+   "price_inr": 329,
+   "kcal": 430,
+   "protein_g": 22,
+   "diet": "veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Chicken Veggie Meal",
+   "section": "Power Bowls",
+   "price_inr": 329,
+   "kcal": 450,
+   "protein_g": 32,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  },
+  {
+   "name": "Post-workout Meal",
+   "section": "Power Bowls",
+   "price_inr": 329,
+   "kcal": 480,
+   "protein_g": 36,
+   "diet": "non-veg",
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#menu"
+  }
+ ],
+ "drinks": [
+  {
+   "name": "Classic Chocolate",
+   "section": "Gains Club",
+   "price_inr": 149,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Vanilla",
+   "section": "Gains Club",
+   "price_inr": 149,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Banana Peanut Butter",
+   "section": "Gains Club",
+   "price_inr": 149,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Strawberry",
+   "section": "Gains Club",
+   "price_inr": 149,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Mixed Berry",
+   "section": "Gains Club",
+   "price_inr": 149,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "+ Vanilla protein scoop",
+   "section": "Gains Club",
+   "price_inr": 99,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "+ Add oats",
+   "section": "Gains Club",
+   "price_inr": 49,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Classic Matcha",
+   "section": "Green Light",
+   "price_inr": 249,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Coconut Matcha",
+   "section": "Green Light",
+   "price_inr": 249,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Strawberry Matcha",
+   "section": "Green Light",
+   "price_inr": 249,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Mixed Berry Matcha",
+   "section": "Green Light",
+   "price_inr": 249,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Banana Oats",
+   "section": "Full Time",
+   "price_inr": 199,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Chocolate Oats",
+   "section": "Full Time",
+   "price_inr": 199,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Mixed Berry Oats",
+   "section": "Full Time",
+   "price_inr": 199,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Tropical Coconut",
+   "section": "Full Time",
+   "price_inr": 199,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Iced Americano",
+   "section": "Cool-Down",
+   "price_inr": 99,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Iced Latte",
+   "section": "Cool-Down",
+   "price_inr": 149,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Cold Brew",
+   "section": "Cool-Down",
+   "price_inr": 129,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Classic Cold Coffee",
+   "section": "Cool-Down",
+   "price_inr": 149,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Lemon Iced Tea",
+   "section": "Cool-Down",
+   "price_inr": 99,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Lemon Peach Tea",
+   "section": "Cool-Down",
+   "price_inr": 139,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Espresso (S)",
+   "section": "Hot Shots",
+   "price_inr": 79,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Espresso (D)",
+   "section": "Hot Shots",
+   "price_inr": 99,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Americano",
+   "section": "Hot Shots",
+   "price_inr": 99,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Cappuccino",
+   "section": "Hot Shots",
+   "price_inr": 149,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Latte",
+   "section": "Hot Shots",
+   "price_inr": 149,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Turmeric Latte",
+   "section": "Hot Shots",
+   "price_inr": 149,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Matcha Latte",
+   "section": "Hot Shots",
+   "price_inr": 249,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Coca-Cola",
+   "section": "Fizz Break",
+   "price_inr": 100,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Diet Coke",
+   "section": "Fizz Break",
+   "price_inr": 100,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Sprite",
+   "section": "Fizz Break",
+   "price_inr": 100,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Fanta",
+   "section": "Fizz Break",
+   "price_inr": 100,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Thums Up",
+   "section": "Fizz Break",
+   "price_inr": 100,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  },
+  {
+   "name": "Red Bull",
+   "section": "Fizz Break",
+   "price_inr": 125,
+   "url": "https://enquiry-web.github.io/active-bites-cafe/#sip"
+  }
+ ]
+}
