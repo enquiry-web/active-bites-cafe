@@ -4,4 +4,4 @@ Allow: /
 Disallow: /checkout
 Disallow: /checkout.html
 
-Sitemap: https://enquiry-web.github.io/active-bites-cafe/sitemap.xml
+Sitemap: https://www.activebitescafe.com/sitemap.xml
