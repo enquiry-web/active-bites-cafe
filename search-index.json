@@ -1,7 +1,7 @@
 {
  "site": "Active Bites Café",
  "base": "https://www.activebitescafe.com",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "pages": [
   {
    "url": "https://www.activebitescafe.com/",
@@ -9,22 +9,22 @@
    "description": "Chef-made healthy bowls, wraps, toasts, shakes and monthly meal plans in Sector 65, Gurugram — calories and protein on every plate. Order for pickup, dine-in or delivery."
   },
   {
-   "url": "https://www.activebitescafe.com/privacy.html",
+   "url": "https://www.activebitescafe.com/privacy",
    "title": "Privacy policy | Active Bites Café",
    "description": "How Active Bites Café (ABC Café), Gurugram collects, uses and protects your personal data, including WhatsApp messages."
   },
   {
-   "url": "https://www.activebitescafe.com/terms.html",
+   "url": "https://www.activebitescafe.com/terms",
    "title": "Terms of service | Active Bites Café",
    "description": "Terms for ordering from Active Bites Café (ABC Café), Sector 65, Gurugram — prices, allergies, payment, meal plans and events."
   },
   {
-   "url": "https://www.activebitescafe.com/refund-policy.html",
+   "url": "https://www.activebitescafe.com/refund-policy",
    "title": "Cancellations & refunds | Active Bites Café",
    "description": "How to cancel an order, meal plan or event with Active Bites Café, and how refunds are paid."
   },
   {
-   "url": "https://www.activebitescafe.com/data-deletion.html",
+   "url": "https://www.activebitescafe.com/data-deletion",
    "title": "Data deletion | Active Bites Café",
    "description": "How to ask Active Bites Café to delete your personal data, or stop WhatsApp marketing messages."
   }

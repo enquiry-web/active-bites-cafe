@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://www.activebitescafe.com/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  <url><loc>https://www.activebitescafe.com/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://www.activebitescafe.com/img/english-breakfast.jpg</image:loc><image:title>English Breakfast</image:title></image:image>
     <image:image><image:loc>https://www.activebitescafe.com/img/spanish-omellete--toast.jpg</image:loc><image:title>Spanish Omellete &amp; Toast</image:title></image:image>
     <image:image><image:loc>https://www.activebitescafe.com/img/scrambled-eggs--toast.jpg</image:loc><image:title>Scrambled Eggs &amp; Toast</image:title></image:image>
@@ -37,8 +37,8 @@
     <image:image><image:loc>https://www.activebitescafe.com/img/paneer-protein-bowl.jpg</image:loc><image:title>Paneer Protein Bowl</image:title></image:image>
     <image:image><image:loc>https://www.activebitescafe.com/img/pre-workout-meal.jpg</image:loc><image:title>Pre-workout Meal</image:title></image:image>
     <image:image><image:loc>https://www.activebitescafe.com/img/chicken-veggie-meal.jpg</image:loc><image:title>Chicken Veggie Meal</image:title></image:image></url>
-  <url><loc>https://www.activebitescafe.com/privacy.html</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.activebitescafe.com/terms.html</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.activebitescafe.com/refund-policy.html</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.activebitescafe.com/data-deletion.html</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.activebitescafe.com/privacy</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.activebitescafe.com/terms</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.activebitescafe.com/refund-policy</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.activebitescafe.com/data-deletion</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
