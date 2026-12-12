@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://www.activebitescafe.com/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  <url><loc>https://www.activebitescafe.com/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://www.activebitescafe.com/img/english-breakfast.jpg</image:loc><image:title>English Breakfast</image:title></image:image>
     <image:image><image:loc>https://www.activebitescafe.com/img/spanish-omellete--toast.jpg</image:loc><image:title>Spanish Omellete &amp; Toast</image:title></image:image>
     <image:image><image:loc>https://www.activebitescafe.com/img/scrambled-eggs--toast.jpg</image:loc><image:title>Scrambled Eggs &amp; Toast</image:title></image:image>
@@ -37,8 +37,60 @@
     <image:image><image:loc>https://www.activebitescafe.com/img/paneer-protein-bowl.jpg</image:loc><image:title>Paneer Protein Bowl</image:title></image:image>
     <image:image><image:loc>https://www.activebitescafe.com/img/pre-workout-meal.jpg</image:loc><image:title>Pre-workout Meal</image:title></image:image>
     <image:image><image:loc>https://www.activebitescafe.com/img/chicken-veggie-meal.jpg</image:loc><image:title>Chicken Veggie Meal</image:title></image:image></url>
-  <url><loc>https://www.activebitescafe.com/privacy</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.activebitescafe.com/terms</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.activebitescafe.com/refund-policy</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.activebitescafe.com/data-deletion</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.activebitescafe.com/privacy</loc><lastmod>2026-12-12</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.activebitescafe.com/terms</loc><lastmod>2026-12-12</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.activebitescafe.com/refund-policy</loc><lastmod>2026-12-12</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.activebitescafe.com/data-deletion</loc><lastmod>2026-12-12</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+
+  <url><loc>https://www.activebitescafe.com/blog</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.activebitescafe.com/blog/healthy-cafe-sector-65-gurugram</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/healthy-cafe-sector-65-gurugram.jpg</image:loc><image:title>Looking for a healthy café in Sector 65, Gurugram? Here&#x27;s what to check</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/high-protein-vegetarian-meals-gurugram</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/high-protein-vegetarian-meals-gurugram.jpg</image:loc><image:title>High-protein vegetarian meals in Gurugram: a practical guide</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/healthy-breakfast-golf-course-extension-road</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/healthy-breakfast-golf-course-extension-road.jpg</image:loc><image:title>Healthy breakfast near Golf Course Extension Road: what to order and why</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/monthly-meal-plans-gurugram</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/monthly-meal-plans-gurugram.jpg</image:loc><image:title>Monthly meal plans in Gurugram: how they work and what they cost</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/what-to-eat-after-gym</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/what-to-eat-after-gym.jpg</image:loc><image:title>What to eat after the gym: a simple post-workout guide</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/pre-workout-meal-timing</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/pre-workout-meal-timing.jpg</image:loc><image:title>Pre-workout meals: what to eat and when, before you train</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/healthy-office-lunch-gurugram</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/healthy-office-lunch-gurugram.jpg</image:loc><image:title>Healthy office lunch in Gurugram: how to stop the 3 pm crash</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/corporate-catering-gurugram-healthy-menu</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/corporate-catering-gurugram-healthy-menu.jpg</image:loc><image:title>Corporate catering in Gurugram: building a healthy menu people actually eat</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/healthy-party-catering-gurugram</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/healthy-party-catering-gurugram.jpg</image:loc><image:title>Healthy party catering in Gurugram: birthdays, kitty parties and get-togethers</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/eating-well-delhi-ncr-winter-smog</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/eating-well-delhi-ncr-winter-smog.jpg</image:loc><image:title>Eating well during Delhi NCR&#x27;s smog season: a realistic guide</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/why-we-print-calories-and-protein</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/why-we-print-calories-and-protein.jpg</image:loc><image:title>Why we print calories and protein on every plate</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/can-pizza-be-healthy</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/can-pizza-be-healthy.jpg</image:loc><image:title>Can pizza be part of a healthy diet? Yes, here&#x27;s how</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/avocado-toast-guide</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/avocado-toast-guide.jpg</image:loc><image:title>The avocado toast guide: four ways, and which one to pick</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/wrap-vs-bowl-vs-sandwich</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/wrap-vs-bowl-vs-sandwich.jpg</image:loc><image:title>Wrap, bowl or sandwich? How to choose the right lunch</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/eating-out-on-a-diet-delhi-ncr</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/eating-out-on-a-diet-delhi-ncr.jpg</image:loc><image:title>Eating out on a diet in Delhi NCR: 10 rules that actually work</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/icmr-dietary-guidelines-2024-simple</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/icmr-dietary-guidelines-2024-simple.jpg</image:loc><image:title>India&#x27;s 2024 dietary guidelines, explained in plain English</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/how-much-protein-do-indians-need</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/how-much-protein-do-indians-need.jpg</image:loc><image:title>How much protein do you really need? A guide for Indian diets</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/healthy-snacks-for-kids-after-sports</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/healthy-snacks-for-kids-after-sports.jpg</image:loc><image:title>Healthy snacks for kids after school and sports practice</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/meal-prep-vs-meal-plan-subscription</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/meal-prep-vs-meal-plan-subscription.jpg</image:loc><image:title>Meal prep or a meal plan subscription? An honest comparison</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/cold-coffee-vs-matcha</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/cold-coffee-vs-matcha.jpg</image:loc><image:title>Cold coffee, cold brew or matcha? A quick guide to café drinks</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/protein-shake-vs-meal-replacement</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/protein-shake-vs-meal-replacement.jpg</image:loc><image:title>Protein shakes, meal-replacement shakes and real food: an honest guide</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/weekend-brunch-sector-65-gurugram</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/weekend-brunch-sector-65-gurugram.jpg</image:loc><image:title>A lighter weekend brunch in Sector 65, Gurugram</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/healthy-dinner-delivery-gurugram-late-workers</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/healthy-dinner-delivery-gurugram-late-workers.jpg</image:loc><image:title>Healthy dinner for late workers in Gurugram: beat the 10 pm order</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/food-for-tennis-padel-weekend-athletes</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/food-for-tennis-padel-weekend-athletes.jpg</image:loc><image:title>What to eat for tennis, padel and weekend sport</image:title></image:image></url>
+  <url><loc>https://www.activebitescafe.com/blog/detox-diets-what-actually-works</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <image:image><image:loc>https://www.activebitescafe.com/blog/img/detox-diets-what-actually-works.jpg</image:loc><image:title>Do detox diets work? What a &#x27;reset&#x27; can and can&#x27;t do</image:title></image:image></url>
 </urlset>
